@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="01_IntroToOOP(CW)/01_IntroToOOP(CW).vcxproj" />
+  <Project Path="02_Constructors(HW)/02_Constructors(HW).vcxproj" />
+  <Project Path="03_InlineStaticDelegation(CW)/03_InlineStaticDelegation(CW).vcxproj" />
+</Solution>

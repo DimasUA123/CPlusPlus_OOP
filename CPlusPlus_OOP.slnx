@@ -3,7 +3,8 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="01_IntroToOOP(CW)/01_IntroToOOP(CW).vcxproj" />
-  <Project Path="02_Constructors(HW)/02_Constructors(HW).vcxproj" />
-  <Project Path="03_InlineStaticDelegation(CW)/03_InlineStaticDelegation(CW).vcxproj" />
+  <Project Path="01_IntroToOOP(CW)/01_IntroToOOP(CW).vcxproj" Id="644a2773-0d0b-4341-9759-5bc20e8dad19" />
+  <Project Path="02_Constructors(HW)/02_Constructors(HW).vcxproj" Id="44a9a0d3-deab-4f6f-8de7-61a0d2138f23" />
+  <Project Path="02_ConstructorsDestructors(HW)/02_ConstructorsDestructors(HW).vcxproj" Id="e7b63a13-c348-403a-804b-142494743d92" />
+  <Project Path="03_InlineStaticDelegation(CW)/03_InlineStaticDelegation(CW).vcxproj" Id="f33fe0ae-2711-4f78-8e14-fee462187f0d" />
 </Solution>

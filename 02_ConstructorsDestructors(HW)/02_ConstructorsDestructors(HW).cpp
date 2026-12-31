@@ -159,7 +159,7 @@ private:
 		{
 			summa += marks[i];
 		}
-		return (float)summa / countMarks;
+		average = summa / countMarks;
 	}
 public:
 	Student()
@@ -180,6 +180,7 @@ public:
 	}
 	void Print()
 	{
+		cout << "\nStudent Info: " << endl;
 		cout << "Name : " << name << endl;
 		cout << "Age : " << age << endl;
 		cout << "Average mark : " << SetAverageMark() << endl;
@@ -202,12 +203,11 @@ public:
 		delete[]marks;
 		marks = temp;
 		countMarks++;
-		average = SetAverageMark();
+		SetAverageMark();
 	}
 
 	void SaveToFile()
 	{
-		
 		ofstream f_out("File.txt");
 		if (f_out.is_open()) {
 			f_out << name << ";";
@@ -236,7 +236,6 @@ public:
 		{
 			this->marks[i] = marks[i];
 		}
-		
 	}
 	void ReadFromFile()
 	{
@@ -283,7 +282,7 @@ int main() {
 	Student st1("Dima", 19);
 	st1.addMark(12);
 	st1.addMark(11);
-	st1.addMark(10);
+	st1.addMark(9);
 
 	st1.Print();
 	st1.SaveToFile();

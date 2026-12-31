@@ -139,7 +139,7 @@ int main()
 
 // Завдання 2
 
-
+/*
 class Student
 {
 private:
@@ -292,3 +292,4 @@ int main() {
 	s2.ReadFromFile();
 	s2.Print();
 }
+*/
